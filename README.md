@@ -1,4 +1,4 @@
-# Québec French pre-check
+# Québec French Checker
 
 A browser-only checker for Québec French-language requirements under the *Charter of the French language*. Paste text or upload a file, choose what it is (product label, website page, sign or ad, document), and get **pass**, **flag** or **needs review** results. Each result shows its rule ID, the reason, a source link and the date the rule was last checked.
 
