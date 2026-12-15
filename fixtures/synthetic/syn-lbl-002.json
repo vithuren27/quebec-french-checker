@@ -1,0 +1,26 @@
+{
+  "id": "SYN-LBL-002",
+  "title": "Complete bilingual label, side by side",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "product-label",
+    "text": "Oatmeal Cookies / Biscuits à l'avoine\nIngredients / Ingrédients: oats/avoine, flour/farine, sugar/sucre, butter/beurre\nContains / Contient : wheat, milk / blé, lait\nKeep refrigerated / Garder réfrigéré\nNet weight / Poids net 300 g"
+  },
+  "expected": {
+    "overall": "needs-review",
+    "rules": {
+      "QC-LBL-001": "pass",
+      "QC-LBL-002": "pass",
+      "QC-TERM-001": "pass",
+      "QC-LBL-003": "needs-review",
+      "QC-LBL-004": "not-applicable"
+    }
+  }
+}

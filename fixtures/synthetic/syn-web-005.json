@@ -1,0 +1,23 @@
+{
+  "id": "SYN-WEB-005",
+  "title": "Online terms of sale only in English",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "website",
+    "text": "Conditions de vente\nTerms and conditions\nBy clicking Place order, you agree to these terms of sale. This agreement is governed by the laws of Québec."
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-WEB-005": "needs-review",
+      "QC-WEB-002": "flag"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SYN-LBL-001",
+  "title": "English-only cookie label",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "product-label",
+    "text": "Oatmeal Cookies\nIngredients: oats, flour, sugar, butter, eggs\nContains: wheat, eggs, milk\nBest before: see top\nNet weight 300 g"
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-LBL-001": "flag",
+      "QC-TERM-001": "flag",
+      "QC-LBL-002": "not-applicable"
+    }
+  }
+}

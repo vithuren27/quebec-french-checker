@@ -1,0 +1,23 @@
+{
+  "id": "SYN-LBL-006",
+  "title": "Brand name and quantity only",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "product-label",
+    "text": "ACME™\n500 g"
+  },
+  "expected": {
+    "overall": "needs-review",
+    "rules": {
+      "QC-LBL-001": "needs-review",
+      "QC-LBL-004": "needs-review"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "quebec-french-checker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-only pre-check of Québec French-language requirements for product labels, websites, signs, ads and documents.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.js",
+    "check": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SYN-WEB-004",
+  "title": "French-only page",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "website",
+    "text": "Bienvenue à la fromagerie\nNos fromages sont faits avec le lait de nos vaches.\nLivraison gratuite pour les commandes de plus de 75 $."
+  },
+  "expected": {
+    "overall": "pass",
+    "rules": {
+      "QC-WEB-001": "pass",
+      "QC-WEB-002": "pass",
+      "QC-WEB-003": "not-applicable"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "SYN-SGN-005",
+  "title": "Large highway billboard with English text",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "sign-ad",
+    "text": "Cabane à sucre ouverte\nSugar shack open",
+    "measurements": {
+      "area": {
+        "fr": 12,
+        "other": 5
+      }
+    },
+    "sign": {
+      "visibleFromHighway": true,
+      "areaM2": 20,
+      "onPremises": false
+    }
+  },
+  "expected": {
+    "overall": "needs-review",
+    "rules": {
+      "QC-SGN-004": "needs-review",
+      "QC-SGN-002": "pass"
+    }
+  }
+}

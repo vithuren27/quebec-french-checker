@@ -1,0 +1,23 @@
+{
+  "id": "SYN-WEB-001",
+  "title": "English-only product page, no French version",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "website",
+    "format": "html",
+    "text": "<html lang=\"en\"><body><h1>Wild blueberry jam</h1><p>Made in small batches with wild blueberries from our farm.</p><p>Add to cart</p></body></html>"
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-WEB-001": "flag"
+    }
+  }
+}

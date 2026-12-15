@@ -1,0 +1,23 @@
+{
+  "id": "SYN-SGN-001",
+  "title": "English-only storefront sign",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "sign-ad",
+    "text": "Fresh Bakery\nOpen every day"
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-SGN-001": "flag",
+      "QC-SGN-002": "not-applicable"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "SYN-SGN-003",
+  "title": "Bilingual sign with French at 1.5 times the space",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "sign-ad",
+    "text": "Grande vente\nBig sale",
+    "measurements": {
+      "area": {
+        "fr": 150,
+        "other": 100
+      }
+    }
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-SGN-002": "flag"
+    }
+  }
+}

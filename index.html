@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Nothing leaves the browser: no third-party hosts, no form submission. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+  <title>Québec French pre-check</title>
+  <link rel="stylesheet" href="src/ui/styles.css">
+  <script type="module" src="src/ui/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Québec French pre-check</h1>
+      <p class="tagline">Checks labels, web pages, signs and documents against draft Charter of the French language rules. A pre-check, not a compliance guarantee.</p>
+    </div>
+    <p class="ruleset-badge" id="ruleset-badge"></p>
+  </header>
+
+  <p class="draft-banner" role="note" id="draft-banner"></p>
+
+  <main class="layout">
+    <form id="check-form" class="panel input-panel" novalidate>
+      <fieldset>
+        <legend><span class="step">1</span> What are you checking?</legend>
+        <div id="context-options" class="context-grid" role="radiogroup" aria-label="Context"></div>
+        <p id="context-description" class="hint"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">2</span> Text</legend>
+        <div class="text-actions">
+          <label class="button file-button">
+            Upload file
+            <input type="file" id="file-input" accept=".txt,.md,.csv,.html,.htm,text/plain,text/html,text/markdown,text/csv">
+          </label>
+          <button type="button" id="load-example" class="button ghost">Load an example</button>
+          <span id="file-name" class="hint file-name"></span>
+        </div>
+        <label for="text-input" class="visually-hidden">Text to check</label>
+        <textarea id="text-input" rows="12" spellcheck="false" placeholder="Paste the label, page, sign or document text here. Put each inscription on its own line."></textarea>
+        <p class="hint">Plain text or HTML (.txt, .md, .csv, .html). Your text stays in this browser tab: nothing is uploaded or saved.</p>
+      </fieldset>
+
+      <fieldset id="details">
+        <legend><span class="step">3</span> Details <span class="optional">optional</span></legend>
+
+        <div class="field" data-input="trademarks">
+          <label for="trademarks">Trademarks or brand names on this item</label>
+          <textarea id="trademarks" rows="2" placeholder="One per line, for example: Maple Hill"></textarea>
+          <p class="hint">Trademarks are left out of the language counts and always go to human review. Marks with ™ or ® are found automatically.</p>
+        </div>
+
+        <div class="field" data-input="exception">
+          <label for="exception">Exception claimed</label>
+          <select id="exception"></select>
+          <p class="hint" id="exception-conditions"></p>
+        </div>
+
+        <div class="field" data-input="measurements">
+          <span class="label">Measurements</span>
+          <table class="measure-table">
+            <thead>
+              <tr><th scope="col"></th><th scope="col">French</th><th scope="col">Other language</th></tr>
+            </thead>
+            <tbody id="measure-rows"></tbody>
+          </table>
+          <p class="hint" id="measure-hint">Use the same unit in both columns (cm, mm, cm², or % of the surface). Leave out hours, phone numbers, addresses, numbers and percentages.</p>
+        </div>
+
+        <div class="field" data-input="sign">
+          <span class="label">Where the sign or ad is shown</span>
+          <label class="check"><input type="checkbox" id="sign-outside"> Visible from outside the premises</label>
+          <label class="check"><input type="checkbox" id="sign-highway"> Billboard visible from a public road or highway</label>
+          <label class="check"><input type="checkbox" id="sign-premises"> On the business's own premises</label>
+          <label class="inline" for="sign-area">Total area of the billboard <input type="number" id="sign-area" min="0" step="0.1" inputmode="decimal"> m²</label>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="button primary">Check text</button>
+        <button type="reset" class="button ghost">Clear</button>
+      </div>
+      <p id="form-error" class="error" role="alert"></p>
+    </form>
+
+    <section class="panel results-panel" id="results" aria-live="polite" aria-label="Results">
+      <div class="empty-state">
+        <h2>Results</h2>
+        <p>Choose what you are checking, paste or upload the text, then select <strong>Check text</strong>.</p>
+        <p>Each result shows its rule ID, the reason, a source link and the date the rule was last checked.</p>
+        <ul class="legend">
+          <li><span class="badge flag">Flag</span> Likely problem to fix.</li>
+          <li><span class="badge needs-review">Needs review</span> A person must decide (trademarks, exceptions, sizes).</li>
+          <li><span class="badge pass">Pass</span> No problem found by this pre-check.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-disclaimer"></p>
+    <p>Runs entirely in your browser. No accounts, no tracking, and the text you check is never sent or stored.</p>
+  </footer>
+</body>
+</html>

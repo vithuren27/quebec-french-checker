@@ -1,0 +1,1042 @@
+{
+  "schemaVersion": 1,
+  "id": "quebec-french-language",
+  "version": "0.1.0",
+  "status": "draft-needs-counsel-review",
+  "jurisdiction": "QC",
+  "lawInForceAsOf": "2025-06-01",
+  "lastReviewed": "2026-12-15",
+  "disclaimer": "Pre-check only. This tool does not give legal advice and does not guarantee compliance with the Charter of the French language or any other law. The rules are drafts that have not yet been reviewed by counsel.",
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-15",
+      "changes": [
+        "Initial draft rule set covering product labels, websites, signs and ads, and documents.",
+        "Markedly-predominant test moved from the repealed C-11, r. 11 to C-11, r. 9 (O.C. 1000-2024, in force 2025-06-01).",
+        "Trademark rules updated for the 2025-06-01 changes (generic and descriptive terms must be in French). All trademark results go to human review.",
+        "Every rule verified against secondary sources only. Primary LégisQuébec text still to be confirmed by counsel."
+      ]
+    }
+  ],
+  "sources": {
+    "charter": {
+      "title": "Charter of the French language, CQLR c. C-11",
+      "short": "Charter",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/C-11",
+      "kind": "primary"
+    },
+    "reg-commerce": {
+      "title": "Regulation respecting the language of commerce and business, CQLR c. C-11, r. 9",
+      "short": "C-11, r. 9",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/C-11,%20r.%209",
+      "kind": "primary"
+    },
+    "reg-commerce-canlii": {
+      "title": "CQLR c. C-11, r. 9 (CanLII consolidation)",
+      "short": "C-11, r. 9 (CanLII)",
+      "url": "https://www.canlii.org/en/qc/laws/regu/cqlr-c-c-11-r-9/latest/cqlr-c-c-11-r-9.html",
+      "kind": "primary-mirror"
+    },
+    "reg-predominance-repealed": {
+      "title": "Regulation defining the scope of the expression \"markedly predominant\", CQLR c. C-11, r. 11 (repealed by O.C. 1000-2024, effective 2025-06-01)",
+      "short": "C-11, r. 11 (repealed)",
+      "url": "https://www.canlii.org/fr/qc/legis/regl/rlrq-c-c-11-r-11/derniere/rlrq-c-c-11-r-11.html",
+      "kind": "primary-historical"
+    },
+    "fasken-2024-final": {
+      "title": "Fasken: Québec publishes final language rules (June 2024)",
+      "url": "https://www.fasken.com/en/knowledge/2024/06/nouveau-reglement-sur-la-langue-du-commerce-et-des-affaires",
+      "kind": "secondary"
+    },
+    "blg-signs-2024": {
+      "title": "BLG: Public signs, posters and commercial advertising (Oct. 2024)",
+      "url": "https://www.blg.com/en/insights/2024/10/the-language-of-commerce-and-business-in-quebec-public-signs-posters-commercial-advertising",
+      "kind": "secondary"
+    },
+    "blg-products-2024": {
+      "title": "BLG: Markings on products (Oct. 2024)",
+      "url": "https://www.blg.com/fr/insights/2024/10/the-regulation-respecting-the-language-of-commerce-and-business-in-quebec-markings-on-products",
+      "kind": "secondary"
+    },
+    "millerthomson-final": {
+      "title": "Miller Thomson: Publication of the final regulation (2024)",
+      "url": "https://www.millerthomson.com/en/insights/marketing-advertising-and-product-compliance/charter-french-language-quebec-publication-final-regulation-respecting-language-commerce-and-business/",
+      "kind": "secondary"
+    },
+    "cassels-tm": {
+      "title": "Cassels: Trademarks in Quebec, new regulations",
+      "url": "https://cassels.com/insights/trademarks-in-quebec-new-regulations-offer-clarity-to-brand-owners/",
+      "kind": "secondary"
+    },
+    "gowling-tm": {
+      "title": "Gowling WLG: Bill 96 and trademarks",
+      "url": "https://gowlingwlg.com/en/insights-resources/articles/2022/bill-96-and-trademarks-what-you-need-to-know",
+      "kind": "secondary"
+    },
+    "dlapiper-2025": {
+      "title": "DLA Piper: Quebec's language laws changed this week (June 2025)",
+      "url": "https://www.dlapiper.com/en-us/insights/publications/2025/06/quebecs-language-laws-changed-this-week",
+      "kind": "secondary"
+    },
+    "educaloi": {
+      "title": "Éducaloi: Language laws and doing business in Quebec",
+      "url": "https://educaloi.qc.ca/en/capsules/language-laws-and-doing-business-in-quebec/",
+      "kind": "secondary"
+    },
+    "cfib-law14": {
+      "title": "CFIB: Everything you need to know about Quebec's Law 14 (Bill 96)",
+      "url": "https://cfib-fcei.ca/en/site/qc-law-14-bill-96",
+      "kind": "secondary"
+    },
+    "oqlf-letter-web": {
+      "title": "OQLF correspondence on commercial publications on websites (access-to-information release AI2425-197)",
+      "url": "https://www.oqlf.gouv.qc.ca/office/RDIPRP/demandes/AI2425-197_document.pdf",
+      "kind": "regulator"
+    },
+    "smartbiggar-swatch": {
+      "title": "Smart & Biggar: Groupe Swatch v. OQLF (TAQ, Oct. 2025)",
+      "url": "https://www.smartbiggar.ca/insights/publication/a-decision-to-watch-groupe-swatch-v-office-québécois-de-la-langue-française",
+      "kind": "secondary"
+    },
+    "gdt-open-data": {
+      "title": "Données Québec: Linguistic and terminology data from the Vitrine linguistique (GDT)",
+      "url": "https://www.donneesquebec.ca/recherche/dataset/donnees-linguistiques",
+      "kind": "dataset"
+    },
+    "termium-open-data": {
+      "title": "Open Government Portal: TERMIUM Plus open data",
+      "url": "https://open.canada.ca/data/en/dataset/94fc74d6-9b9a-4c2e-9c6c-45a5092453aa",
+      "kind": "dataset"
+    }
+  },
+  "contexts": [
+    {
+      "id": "product-label",
+      "label": "Product label",
+      "description": "Inscriptions on a product, its container or wrapping (Charter s. 51).",
+      "inputs": [
+        "trademarks",
+        "exception",
+        "measurements"
+      ],
+      "measurementFields": [
+        "charHeight",
+        "area"
+      ],
+      "exceptions": [
+        {
+          "id": "export-only",
+          "label": "Sold only outside Québec",
+          "conditions": "The product is intended only for markets outside Québec.",
+          "verified": "secondary"
+        },
+        {
+          "id": "transport-container",
+          "label": "Shipping container",
+          "conditions": "The inscription is on a container used only for interprovincial or international transport of goods.",
+          "verified": "secondary"
+        },
+        {
+          "id": "trade-fair",
+          "label": "Trade fair display",
+          "conditions": "The product comes from outside Québec, has not yet been marketed in Québec, and is shown at a convention, conference, fair or exhibition.",
+          "verified": "secondary"
+        },
+        {
+          "id": "cultural-educational",
+          "label": "Cultural or educational product",
+          "conditions": "A book, magazine, publication, disc, film, tape, or a non-promotional greeting card, appointment book or calendar, whose content is in another language or has no language content.",
+          "verified": "secondary"
+        },
+        {
+          "id": "specialized-outside-qc",
+          "label": "Specialized product from outside Québec",
+          "conditions": "A product from outside Québec for medical, pharmaceutical or scientific use. Extra conditions apply (French on the wrapping or an accompanying document, availability of a French equivalent). The exact conditions are not confirmed.",
+          "verified": "unconfirmed"
+        },
+        {
+          "id": "firm-name-outside-qc",
+          "label": "Name of a firm based outside Québec",
+          "conditions": "The other-language text is only the name of an enterprise established exclusively outside Québec.",
+          "verified": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "website",
+      "label": "Website page",
+      "description": "Product pages, marketing pages, order forms and other commercial content published online (Charter s. 52). Paste text or upload the saved HTML of a page.",
+      "inputs": [
+        "trademarks"
+      ],
+      "measurementFields": [],
+      "exceptions": []
+    },
+    {
+      "id": "sign-ad",
+      "label": "Sign or ad",
+      "description": "Public signs, posters and commercial advertising, including online ads (Charter s. 58 and 58.1).",
+      "inputs": [
+        "trademarks",
+        "exception",
+        "measurements",
+        "sign"
+      ],
+      "measurementFields": [
+        "area",
+        "charHeight"
+      ],
+      "exceptions": [
+        {
+          "id": "specialized-event",
+          "label": "Event for a specialized public",
+          "conditions": "Advertising for a convention, conference, fair or exhibition aimed only at a specialized or limited public.",
+          "verified": "secondary"
+        },
+        {
+          "id": "dynamic-signage",
+          "label": "Dynamic (alternating) sign",
+          "conditions": "A screen or sign that alternates French and other-language messages. The final 2024 regulation added a specific rule for this; its exact conditions (time shown, alternation) are not confirmed.",
+          "verified": "unconfirmed"
+        }
+      ]
+    },
+    {
+      "id": "document",
+      "label": "Document",
+      "description": "Documents supplied with a product (directions, warranty), catalogues, brochures, flyers, order forms, invoices and contracts (Charter s. 51, 52, 55, 57).",
+      "inputs": [
+        "trademarks"
+      ],
+      "measurementFields": [],
+      "exceptions": []
+    }
+  ],
+  "rules": [
+    {
+      "id": "QC-LBL-001",
+      "title": "French is present on the label",
+      "contexts": [
+        "product-label"
+      ],
+      "summary": "Every inscription on a product, its container or wrapping must be in French. Other languages may be added.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51"
+        }
+      ],
+      "secondarySources": [
+        "educaloi",
+        "cfib-law14"
+      ],
+      "check": {
+        "type": "french-present",
+        "params": {
+          "minFrenchLetters": 3
+        }
+      },
+      "messages": {
+        "pass": "French text found ({frenchLetters} French letters).",
+        "flag": "No French found. The label text appears to be only in {otherLanguages}.",
+        "needs-review.exception": "No French found, but you indicated the exception \"{exceptionLabel}\". A person must confirm that the exception applies.",
+        "needs-review.noLanguage": "No language could be detected (the text may be only brand names, numbers or symbols). Review the label by hand."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Section 51 wording not quoted from LégisQuébec (host unreachable from the build environment). Confirm current text."
+      },
+      "openQuestions": [
+        "OQ-2"
+      ]
+    },
+    {
+      "id": "QC-LBL-002",
+      "title": "French covers all the other-language text",
+      "contexts": [
+        "product-label"
+      ],
+      "summary": "Each other-language inscription needs a French version. If the other-language text is longer than the French, some French is probably missing.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51"
+        }
+      ],
+      "secondarySources": [
+        "educaloi"
+      ],
+      "check": {
+        "type": "language-balance",
+        "params": {
+          "maxOtherToFrenchRatio": 1.25,
+          "minOtherLetters": 12
+        }
+      },
+      "messages": {
+        "pass": "The French text is at least as long as the other-language text (ratio {ratio}).",
+        "pass.frenchOnly": "All detected text is in French.",
+        "flag": "The other-language text is {ratio}× the length of the French text. Some inscriptions probably have no French version."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Heuristic. A length ratio cannot prove that each inscription has a French equivalent; it only catches large gaps. Short label terms are about the same length in both languages, so the threshold is 1.25 (other-language text at least 25% longer than the French). Tune on real fixtures."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-LBL-003",
+      "title": "French is not less prominent than other languages",
+      "contexts": [
+        "product-label"
+      ],
+      "summary": "No inscription in another language may be given greater prominence than the French one, or be available on more favourable terms.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51"
+        }
+      ],
+      "secondarySources": [
+        "educaloi"
+      ],
+      "check": {
+        "type": "measured-ratio",
+        "params": {
+          "requireAny": true,
+          "measures": [
+            {
+              "key": "charHeight",
+              "label": "character height",
+              "minRatio": 1.0,
+              "belowOutcome": "flag"
+            },
+            {
+              "key": "area",
+              "label": "text area",
+              "minRatio": 1.0,
+              "belowOutcome": "flag"
+            }
+          ]
+        }
+      },
+      "messages": {
+        "pass": "The French {measureLabels} are at least equal to the other language.",
+        "pass.frenchOnly": "No other-language text detected, so prominence does not apply.",
+        "flag.below": "The French {measureLabel} is {ratio}× the other language's. French must not be less prominent.",
+        "needs-review.missing": "Prominence (size, position, colour) cannot be judged from text. Enter the French and other-language character heights or text areas, or check the label visually."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "The 'greater prominence' and 'more favourable terms' wording is from secondary summaries of s. 51 as amended by Law 14. Confirm the exact statutory test and whether size is the right measure."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-LBL-004",
+      "title": "Trademarks in another language",
+      "contexts": [
+        "product-label"
+      ],
+      "summary": "A recognized trademark may appear only in another language if no French version is registered. Since 2025-06-01, generic or descriptive words in the mark must also appear in French on the product.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51.1"
+        },
+        {
+          "source": "reg-commerce",
+          "pinpoint": "s. 7 and following (trademark provisions)"
+        }
+      ],
+      "secondarySources": [
+        "cassels-tm",
+        "gowling-tm",
+        "millerthomson-final",
+        "blg-products-2024"
+      ],
+      "check": {
+        "type": "trademark-review",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "Trademark(s) found: {marks}. Confirm that each is a recognized trademark with no registered French version, and that any generic or descriptive words also appear in French.",
+        "needs-review.generic": "Trademark(s) found: {marks}. These words in the mark look generic or descriptive: {genericTerms}. Since 2025-06-01 they must also appear in French on the product. Confirm the mark is recognized and has no registered French version."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Sources disagree on whether unregistered (common-law) marks still qualify after 2025-06-01 (Cassels and BLG: yes, 'recognized' includes them; Gowling: registered only). Transition: products made before 2025-06-01 may be sold until 2027-06-01 if no French version was registered as of 2024-06-26 (Miller Thomson). Always human review."
+      },
+      "openQuestions": [
+        "OQ-2"
+      ]
+    },
+    {
+      "id": "QC-LBL-005",
+      "title": "Claimed exception",
+      "contexts": [
+        "product-label"
+      ],
+      "summary": "Some products may carry inscriptions only in another language. Each exception has conditions a person must confirm.",
+      "legalBasis": [
+        {
+          "source": "reg-commerce",
+          "pinpoint": "exceptions to s. 51 of the Charter"
+        }
+      ],
+      "secondarySources": [
+        "blg-products-2024"
+      ],
+      "check": {
+        "type": "exception-claim",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "You indicated \"{exceptionLabel}\". Conditions to confirm: {exceptionConditions}"
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Exception list compiled from secondary sources and older consolidations. Section numbers and the 'specialized product' conditions are not confirmed."
+      },
+      "openQuestions": [
+        "OQ-2"
+      ]
+    },
+    {
+      "id": "QC-TERM-001",
+      "title": "Common label terms have a French counterpart",
+      "contexts": [
+        "product-label",
+        "document"
+      ],
+      "summary": "Detection aid: common English label terms (for example 'Ingredients', 'Keep refrigerated') should have a French counterpart somewhere in the text.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51"
+        }
+      ],
+      "secondarySources": [],
+      "check": {
+        "type": "term-pairs",
+        "params": {
+          "termList": "label-terms"
+        }
+      },
+      "messages": {
+        "pass": "{foundCount} common label term(s) found, each with a French counterpart.",
+        "flag": "These terms have no French counterpart in the text: {missing}."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "none",
+        "note": "Placeholder. The term list is self-authored, not OQLF terminology, and needs a French-speaking reviewer. It is a detection aid, not a legal requirement to use specific words."
+      },
+      "openQuestions": [
+        "OQ-4"
+      ]
+    },
+    {
+      "id": "QC-WEB-001",
+      "title": "A French version of the page is available",
+      "contexts": [
+        "website"
+      ],
+      "summary": "Regardless of medium, catalogues, brochures, order forms and similar documents available to the public must be in French. The OQLF treats commercial website content as covered.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 52"
+        }
+      ],
+      "secondarySources": [
+        "oqlf-letter-web",
+        "educaloi"
+      ],
+      "check": {
+        "type": "french-present",
+        "params": {
+          "minFrenchLetters": 3,
+          "acceptFrenchAlternate": true
+        }
+      },
+      "messages": {
+        "pass": "French content found on the page ({frenchLetters} French letters).",
+        "flag": "No French content found, and the page does not link to a French version. Text appears to be only in {otherLanguages}.",
+        "needs-review.alternate": "This page has no French content but links to a French version ({alternates}). Confirm that the French version is complete and just as easy to reach.",
+        "needs-review.noLanguage": "No language could be detected on this page. Review it by hand."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Section 52 does not name websites. Coverage of websites rests on OQLF practice (OQLF letter released under access to information) and secondary guides."
+      },
+      "openQuestions": [
+        "OQ-3"
+      ]
+    },
+    {
+      "id": "QC-WEB-002",
+      "title": "French content is as complete as the other language",
+      "contexts": [
+        "website"
+      ],
+      "summary": "No one may publish such a document in another language unless the French version is available on terms at least as favourable. Missing French content is a sign the French version is less favourable.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 52, para. 2"
+        }
+      ],
+      "secondarySources": [
+        "oqlf-letter-web"
+      ],
+      "check": {
+        "type": "language-balance",
+        "params": {
+          "maxOtherToFrenchRatio": 1.15,
+          "minOtherLetters": 40
+        }
+      },
+      "messages": {
+        "pass": "The French content is at least as long as the other-language content (ratio {ratio}).",
+        "pass.frenchOnly": "All detected content is in French.",
+        "flag": "The other-language content is {ratio}× the length of the French content. Part of the page may be missing in French."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Heuristic on one page. A French version on a separate URL must be checked separately. Threshold 1.15: French prose usually runs longer than English, so English text 15% longer than the French suggests missing content. Tune on real fixtures."
+      },
+      "openQuestions": [
+        "OQ-3"
+      ]
+    },
+    {
+      "id": "QC-WEB-003",
+      "title": "Offers and prices also appear in French",
+      "contexts": [
+        "website"
+      ],
+      "summary": "An offer, price or discount shown only in another language makes that version more favourable than the French one.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 52, para. 2"
+        }
+      ],
+      "secondarySources": [
+        "oqlf-letter-web"
+      ],
+      "check": {
+        "type": "offer-parity",
+        "params": {}
+      },
+      "messages": {
+        "pass": "Offers and figures in the other-language text also appear in the French text.",
+        "flag": "These offers or figures appear only in the other-language text: {missing}."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Interpretation of 'terms at least as favourable'. Confirm with counsel that offer and price parity is the right test."
+      },
+      "openQuestions": [
+        "OQ-3"
+      ]
+    },
+    {
+      "id": "QC-WEB-004",
+      "title": "Trademarks on the page",
+      "contexts": [
+        "website"
+      ],
+      "summary": "Trademarks may appear in another language under conditions. Always reviewed by a person.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51.1 and 52"
+        },
+        {
+          "source": "reg-commerce",
+          "pinpoint": "trademark provisions"
+        }
+      ],
+      "secondarySources": [
+        "cassels-tm",
+        "gowling-tm"
+      ],
+      "check": {
+        "type": "trademark-review",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "Trademark(s) found: {marks}. Confirm that each is a recognized trademark with no registered French version.",
+        "needs-review.generic": "Trademark(s) found: {marks}. These words in the mark look generic or descriptive: {genericTerms}. Confirm whether they need a French version on this page."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "How the trademark exception applies to web publications under s. 52 is not confirmed."
+      },
+      "openQuestions": [
+        "OQ-2",
+        "OQ-3"
+      ]
+    },
+    {
+      "id": "QC-WEB-005",
+      "title": "Online terms or contracts",
+      "contexts": [
+        "website",
+        "document"
+      ],
+      "summary": "For contracts of adhesion (standard terms the customer cannot negotiate), the French version must be given first. The parties may then choose another language.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 55"
+        }
+      ],
+      "secondarySources": [
+        "dlapiper-2025",
+        "millerthomson-final"
+      ],
+      "check": {
+        "type": "contract-detect",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "This text looks like contract terms ({matches}). Confirm that the French version is provided first.",
+        "needs-review.noFrench": "This text looks like contract terms ({matches}) and no French terms were detected. A contract of adhesion must be offered in French first."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Detection by keyword only. Section 55 has exceptions (for example certain contracts with parties outside Québec) that are not modelled."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-SGN-001",
+      "title": "French is present on the sign or ad",
+      "contexts": [
+        "sign-ad"
+      ],
+      "summary": "Public signs, posters and commercial advertising must be in French. Another language may be added if French is markedly predominant.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 58"
+        }
+      ],
+      "secondarySources": [
+        "blg-signs-2024",
+        "educaloi"
+      ],
+      "check": {
+        "type": "french-present",
+        "params": {
+          "minFrenchLetters": 3
+        }
+      },
+      "messages": {
+        "pass": "French text found ({frenchLetters} French letters).",
+        "flag": "No French found. The sign or ad appears to be only in {otherLanguages}.",
+        "needs-review.exception": "No French found, but you indicated the exception \"{exceptionLabel}\". A person must confirm that the exception applies.",
+        "needs-review.noLanguage": "No language could be detected (the text may be only a brand name, numbers or symbols). Review the sign by hand."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Confirm the s. 58 wording as amended by Law 14."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-SGN-002",
+      "title": "French is markedly predominant",
+      "contexts": [
+        "sign-ad"
+      ],
+      "summary": "French has a much greater visual impact: in the same visual field, the space for French text is at least twice the space for other-language text. Business hours, phone numbers, addresses, numbers and percentages are left out of the calculation.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 58"
+        },
+        {
+          "source": "reg-commerce",
+          "pinpoint": "markedly-predominant provisions added by O.C. 1000-2024 (about ss. 27.6 to 27.10; numbering to confirm)"
+        }
+      ],
+      "secondarySources": [
+        "fasken-2024-final",
+        "blg-signs-2024",
+        "educaloi"
+      ],
+      "check": {
+        "type": "measured-ratio",
+        "params": {
+          "requireAny": false,
+          "required": [
+            "area"
+          ],
+          "showTextProxy": true,
+          "measures": [
+            {
+              "key": "area",
+              "label": "text area",
+              "minRatio": 2.0,
+              "belowOutcome": "flag"
+            },
+            {
+              "key": "charHeight",
+              "label": "character height",
+              "minRatio": 2.0,
+              "belowOutcome": "needs-review",
+              "floorRatio": 1.0,
+              "belowFloorOutcome": "flag"
+            }
+          ]
+        }
+      },
+      "messages": {
+        "pass": "The French {measureLabels} meet the 2:1 test.",
+        "pass.frenchOnly": "No other-language text detected, so the markedly-predominant test does not apply.",
+        "flag.below": "The French {measureLabel} is only {ratio}× the other language's. French needs at least {minRatio}×.",
+        "needs-review.below": "The French {measureLabel} is {ratio}× the other language's. The repealed 2016 rule required {minRatio}×; confirm whether character size is still part of the current test.",
+        "needs-review.missing": "Enter the space taken by French text and by other-language text (same unit) to run the 2:1 test. Text-only estimate: French has {textProxyRatio}× the letters of the other language, which is not a space measurement."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "C-11, r. 11 was repealed effective 2025-06-01 and the test moved into C-11, r. 9 (Fasken, CanLII). Sources disagree on whether the old 'characters twice as large' condition survived; Fasken says the final text measures space. Exclusions (hours, phone numbers, addresses, numbers, percentages) and the dynamic-signage rule are from Fasken. Confirm section numbers and wording."
+      },
+      "openQuestions": [
+        "OQ-1"
+      ]
+    },
+    {
+      "id": "QC-SGN-003",
+      "title": "Trademark on a sign visible from outside",
+      "contexts": [
+        "sign-ad"
+      ],
+      "summary": "Since 2025-06-01, a trademark or enterprise name in another language on a sign visible from outside must be accompanied by French terms (for example a generic term, a description of the products or services, or a slogan), and French must be markedly predominant.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 58.1"
+        },
+        {
+          "source": "reg-commerce",
+          "pinpoint": "outdoor signage provisions added by O.C. 1000-2024"
+        }
+      ],
+      "secondarySources": [
+        "blg-signs-2024",
+        "fasken-2024-final",
+        "smartbiggar-swatch"
+      ],
+      "check": {
+        "type": "outdoor-trademark",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "Trademark(s) on a sign visible from outside: {marks}. French text is present; confirm it is a generic term, description or slogan and that French is markedly predominant.",
+        "needs-review.noFrench": "Trademark(s) on a sign visible from outside: {marks}. No accompanying French terms were detected. Since 2025-06-01 this usually needs French terms. A person must review."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "A Tribunal administratif du Québec decision (Groupe Swatch, Oct. 2025) set aside an OQLF order about a registered mark on a building sign; check its reach. Always human review."
+      },
+      "openQuestions": [
+        "OQ-1",
+        "OQ-2"
+      ]
+    },
+    {
+      "id": "QC-SGN-004",
+      "title": "Large billboard visible from a public road",
+      "contexts": [
+        "sign-ad"
+      ],
+      "summary": "Commercial advertising on billboards of 16 m² or more visible from a public highway, other than on the business's own premises, may have to be in French only.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 58 (regulation-making power; paragraph to confirm)"
+        },
+        {
+          "source": "reg-commerce",
+          "pinpoint": "billboard provision (section to confirm)"
+        }
+      ],
+      "secondarySources": [],
+      "check": {
+        "type": "large-billboard",
+        "params": {
+          "minAreaM2": 16
+        }
+      },
+      "messages": {
+        "pass.frenchOnly": "Large billboard visible from a public road, and all detected text is French.",
+        "needs-review": "This billboard is {areaM2} m², visible from a public road and not on the business's premises. Other-language text was found; this kind of billboard may have to be French only."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Found only in search snippets and an older consolidation. Low confidence that the rule is current; counsel to confirm before launch or remove."
+      },
+      "openQuestions": [
+        "OQ-1"
+      ]
+    },
+    {
+      "id": "QC-SGN-005",
+      "title": "Offers and prices also appear in French",
+      "contexts": [
+        "sign-ad"
+      ],
+      "summary": "An offer or price shown only in another language undercuts French predominance and gives the other language better terms.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 58"
+        }
+      ],
+      "secondarySources": [],
+      "check": {
+        "type": "offer-parity",
+        "params": {}
+      },
+      "messages": {
+        "pass": "Offers and figures in the other-language text also appear in the French text.",
+        "flag": "These offers or figures appear only in the other-language text: {missing}."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "none",
+        "note": "Practical check derived from s. 58, not a stated rule. Counsel to confirm it should be a flag rather than a review item."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-SGN-006",
+      "title": "Claimed exception",
+      "contexts": [
+        "sign-ad"
+      ],
+      "summary": "Some advertising may be in another language only, or need not have French predominant. Each exception has conditions a person must confirm.",
+      "legalBasis": [
+        {
+          "source": "reg-commerce",
+          "pinpoint": "exceptions to s. 58 of the Charter"
+        }
+      ],
+      "secondarySources": [
+        "fasken-2024-final"
+      ],
+      "check": {
+        "type": "exception-claim",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "You indicated \"{exceptionLabel}\". Conditions to confirm: {exceptionConditions}"
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Exception list incomplete and not confirmed against the regulation text."
+      },
+      "openQuestions": [
+        "OQ-1"
+      ]
+    },
+    {
+      "id": "QC-DOC-001",
+      "title": "French is present in the document",
+      "contexts": [
+        "document"
+      ],
+      "summary": "Documents supplied with a product (directions, warranty), catalogues, brochures, order forms, invoices and receipts must be in French.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "ss. 51, 52 and 57"
+        }
+      ],
+      "secondarySources": [
+        "educaloi"
+      ],
+      "check": {
+        "type": "french-present",
+        "params": {
+          "minFrenchLetters": 3
+        }
+      },
+      "messages": {
+        "pass": "French text found ({frenchLetters} French letters).",
+        "flag": "No French found. The document appears to be only in {otherLanguages}.",
+        "needs-review.noLanguage": "No language could be detected. Review the document by hand."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Confirm s. 57 (invoices, receipts) wording and exceptions."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-DOC-002",
+      "title": "French is as complete as the other language",
+      "contexts": [
+        "document"
+      ],
+      "summary": "Another-language version may not be available on more favourable terms than the French. Missing French text is a sign of that.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "ss. 51 and 52"
+        }
+      ],
+      "secondarySources": [],
+      "check": {
+        "type": "language-balance",
+        "params": {
+          "maxOtherToFrenchRatio": 1.15,
+          "minOtherLetters": 40
+        }
+      },
+      "messages": {
+        "pass": "The French text is at least as long as the other-language text (ratio {ratio}).",
+        "pass.frenchOnly": "All detected text is in French.",
+        "flag": "The other-language text is {ratio}× the length of the French text. Part of the document may be missing in French."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Heuristic, same limits as QC-LBL-002. Threshold 1.15: French prose usually runs longer than English, so English text 15% longer than the French suggests missing content. Tune on real fixtures."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-DOC-003",
+      "title": "Offers and prices also appear in French",
+      "contexts": [
+        "document"
+      ],
+      "summary": "An offer, price or warranty term shown only in another language makes that version more favourable.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "ss. 51 and 52"
+        }
+      ],
+      "secondarySources": [],
+      "check": {
+        "type": "offer-parity",
+        "params": {}
+      },
+      "messages": {
+        "pass": "Offers and figures in the other-language text also appear in the French text.",
+        "flag": "These offers or figures appear only in the other-language text: {missing}."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "none",
+        "note": "Practical parity check; counsel to confirm."
+      },
+      "openQuestions": []
+    },
+    {
+      "id": "QC-DOC-004",
+      "title": "Trademarks in the document",
+      "contexts": [
+        "document"
+      ],
+      "summary": "Trademarks may appear in another language under conditions. Always reviewed by a person.",
+      "legalBasis": [
+        {
+          "source": "charter",
+          "pinpoint": "s. 51.1"
+        }
+      ],
+      "secondarySources": [
+        "cassels-tm",
+        "gowling-tm"
+      ],
+      "check": {
+        "type": "trademark-review",
+        "params": {}
+      },
+      "messages": {
+        "needs-review": "Trademark(s) found: {marks}. Confirm that each is a recognized trademark with no registered French version.",
+        "needs-review.generic": "Trademark(s) found: {marks}. These words in the mark look generic or descriptive: {genericTerms}. Confirm whether they need a French version."
+      },
+      "verification": {
+        "status": "needs-counsel-review",
+        "lastChecked": "2026-12-15",
+        "checkedAgainst": "secondary",
+        "note": "Same open points as QC-LBL-004."
+      },
+      "openQuestions": [
+        "OQ-2"
+      ]
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "OQ-1",
+      "question": "Which regulation sets the markedly-predominant threshold, and what is the current test?",
+      "status": "partly-answered",
+      "finding": "C-11, r. 11 was repealed by O.C. 1000-2024, in force 2025-06-01. The test now sits in C-11, r. 9: French has a much greater visual impact, meaning at least twice the space of the other language in the same visual field. Hours, phone numbers, addresses, numbers and percentages are excluded. Still open: exact section numbers, whether character size still counts, and the dynamic-signage conditions."
+    },
+    {
+      "id": "OQ-2",
+      "question": "What is the exact list of exceptions for product inscriptions?",
+      "status": "partly-answered",
+      "finding": "Secondary sources list: export only, transport containers, trade-fair displays of products from outside Québec, cultural or educational products, specialized products from outside Québec (medical, pharmaceutical, scientific; conditions unconfirmed), names of firms based only outside Québec, and recognized trademarks (with French generic or descriptive terms since 2025-06-01). Still open: exact wording and section numbers; whether unregistered marks still qualify."
+    },
+    {
+      "id": "OQ-3",
+      "question": "How does the website rule treat product pages versus general marketing?",
+      "status": "partly-answered",
+      "finding": "Both are treated the same under s. 52 ('regardless of the medium used'; order forms are listed by name). The OQLF treats commercial website content as covered. Paid online ads are commercial advertising under s. 58 instead. Label images shown on a page are product inscriptions under s. 51. Online terms are contracts under s. 55. Still open: the OQLF's current published guidance and how a separate French URL is judged 'at least as favourable'."
+    },
+    {
+      "id": "OQ-4",
+      "question": "Can official OQLF terminology be reused, and under what licence?",
+      "status": "answered-pending-confirmation",
+      "finding": "The GDT open datasets on Données Québec are published under CC BY-NC-SA 4.0: no commercial use, share-alike. A paid product cannot ship them without written permission from the OQLF. TERMIUM Plus (federal) open data is under the Open Government Licence – Canada, which allows commercial use with attribution. v1 uses a small self-authored term list instead."
+    }
+  ]
+}

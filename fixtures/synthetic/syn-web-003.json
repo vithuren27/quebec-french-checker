@@ -1,0 +1,23 @@
+{
+  "id": "SYN-WEB-003",
+  "title": "Bilingual page with an English-only promotion",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "website",
+    "text": "Our maple products are made in Québec.\nNos produits de l'érable sont fabriqués au Québec.\nFree shipping on orders over $75!\nDécouvrez notre boutique."
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-WEB-003": "flag",
+      "QC-WEB-001": "pass"
+    }
+  }
+}

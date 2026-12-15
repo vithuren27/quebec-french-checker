@@ -1,0 +1,23 @@
+{
+  "id": "SYN-DOC-002",
+  "title": "French-only care instructions",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "document",
+    "text": "Mode d'emploi\nLaver à la main à l'eau froide.\nNe pas mettre au sèche-linge.\nConserver dans un endroit frais et sec."
+  },
+  "expected": {
+    "overall": "pass",
+    "rules": {
+      "QC-DOC-001": "pass",
+      "QC-DOC-002": "pass"
+    }
+  }
+}

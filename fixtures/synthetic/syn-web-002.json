@@ -1,0 +1,23 @@
+{
+  "id": "SYN-WEB-002",
+  "title": "English page that links to a French version",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "website",
+    "format": "html",
+    "text": "<html lang=\"en\"><head><link rel=\"alternate\" hreflang=\"fr-CA\" href=\"https://example.com/fr/\"></head><body><a href=\"/fr/\">Français</a><h1>About our bakery</h1><p>We bake fresh bread every morning.</p></body></html>"
+  },
+  "expected": {
+    "overall": "needs-review",
+    "rules": {
+      "QC-WEB-001": "needs-review"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "SYN-LBL-003",
+  "title": "Bilingual label with smaller French characters",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "product-label",
+    "text": "Raspberry Jam\nConfiture de framboises\nIngredients: raspberries, sugar, pectin\nIngrédients : framboises, sucre, pectine",
+    "measurements": {
+      "charHeight": {
+        "fr": 3,
+        "other": 4
+      }
+    }
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-LBL-003": "flag",
+      "QC-LBL-001": "pass"
+    }
+  }
+}

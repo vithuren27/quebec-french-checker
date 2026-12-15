@@ -1,0 +1,24 @@
+{
+  "id": "SYN-DOC-001",
+  "title": "Warranty with a longer English section and an English-only price",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "document",
+    "text": "Limited warranty\nThis product is covered for 2 years from the date of purchase against defects in materials and workmanship.\nExtended warranty: add 3 years for $19.99.\nGarantie limitée\nCe produit est garanti 2 ans à partir de la date d'achat."
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-DOC-002": "flag",
+      "QC-DOC-003": "flag",
+      "QC-DOC-001": "pass"
+    }
+  }
+}

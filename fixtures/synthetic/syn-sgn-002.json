@@ -1,0 +1,33 @@
+{
+  "id": "SYN-SGN-002",
+  "title": "Bilingual sign meeting the 2:1 test",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "sign-ad",
+    "text": "Boulangerie artisanale\nPain frais tous les jours\nFresh bread daily",
+    "measurements": {
+      "area": {
+        "fr": 2.5,
+        "other": 1
+      },
+      "charHeight": {
+        "fr": 12,
+        "other": 6
+      }
+    }
+  },
+  "expected": {
+    "overall": "pass",
+    "rules": {
+      "QC-SGN-001": "pass",
+      "QC-SGN-002": "pass"
+    }
+  }
+}

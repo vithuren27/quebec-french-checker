@@ -1,0 +1,32 @@
+{
+  "id": "SYN-SGN-006",
+  "title": "Enough space but characters under twice as tall",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "sign-ad",
+    "text": "Soldes d'hiver\nWinter sale",
+    "measurements": {
+      "area": {
+        "fr": 3,
+        "other": 1
+      },
+      "charHeight": {
+        "fr": 9,
+        "other": 6
+      }
+    }
+  },
+  "expected": {
+    "overall": "needs-review",
+    "rules": {
+      "QC-SGN-002": "needs-review"
+    }
+  }
+}

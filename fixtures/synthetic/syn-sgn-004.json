@@ -1,0 +1,29 @@
+{
+  "id": "SYN-SGN-004",
+  "title": "Outdoor trademark sign with no French terms",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": ""
+  },
+  "input": {
+    "context": "sign-ad",
+    "text": "MAPLE HILL\nBakery",
+    "trademarks": [
+      "MAPLE HILL"
+    ],
+    "sign": {
+      "visibleFromOutside": true
+    }
+  },
+  "expected": {
+    "overall": "flag",
+    "rules": {
+      "QC-SGN-001": "flag",
+      "QC-SGN-003": "needs-review"
+    }
+  }
+}

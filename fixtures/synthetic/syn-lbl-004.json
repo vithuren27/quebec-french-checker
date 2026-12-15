@@ -1,0 +1,23 @@
+{
+  "id": "SYN-LBL-004",
+  "title": "Trademark with an untranslated descriptive word",
+  "provenance": "synthetic",
+  "source": null,
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "date": null,
+    "notes": "'Honey' is part of the mark and 'miel' appears nowhere, so the descriptive-term warning should show."
+  },
+  "input": {
+    "context": "product-label",
+    "text": "Golden Honey Crisps™\nCraquelins dorés\nIngredients: flour, oil, salt\nIngrédients : farine, huile, sel"
+  },
+  "expected": {
+    "overall": "needs-review",
+    "rules": {
+      "QC-LBL-004": "needs-review",
+      "QC-LBL-001": "pass"
+    }
+  }
+}
